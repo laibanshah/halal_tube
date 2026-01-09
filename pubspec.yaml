@@ -1,0 +1,45 @@
+name: halal_tube
+description: Ad-Free Player and Downloader.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Icons
+  cupertino_icons: ^1.0.2
+
+  # Core Logic
+  youtube_explode_dart: ^2.0.0
+  receive_sharing_intent: ^1.8.1
+
+  # Player
+  media_kit: ^1.1.0
+  media_kit_video: ^1.2.0
+
+  # Storage & Permissions
+  path_provider: ^2.1.1
+  permission_handler: ^11.0.1
+
+  # Downloading & Processing
+  flutter_downloader: ^1.11.0
+  sqlite3_flutter_libs: ^0.5.0
+  path: ^1.8.3
+  # Using Min-GPL to keep app size manageable while supporting standard MP4
+  # Using maintained fork to fix deprecated package issues
+  ffmpeg_kit_flutter_new: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
